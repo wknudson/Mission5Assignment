@@ -1,0 +1,36 @@
+﻿@{
+}
+<div class="container mt-5">
+    <h2>Hiking Tutoring Calculator</h2>
+    <p>Enter the number of hours you'd like to spend learning about Appalachian trails and gear.</p>
+
+    <form class="bg-light p-4 border rounded shadow-sm">
+        <div class="mb-3">
+            <label for="hours" class="form-label">Number of Hours:</label>
+            <input type="number" id="hours" class="form-control" placeholder="Enter a positive number" min="1" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Hourly Rate ($):</label>
+            <input type="text" id="rate" class="form-control" value="25" readonly />
+        </div>
+
+        <div class="mb-3">
+            <button type="button" id="btnCalculate" class="btn btn-primary">Calculate Total</button>
+        </div>
+
+        <div class="mb-3">
+            <label for="total" class="form-label">Total Estimated Cost:</label>
+            <div class="input-group">
+                <span class="input-group-text">$</span>
+                <input type="text" id="total" class="form-control" readonly placeholder="Total will appear here" />
+            </div>
+        </div>
+
+        <div id="error-msg" class="text-danger" style="display:none;">Please enter a valid positive number of hours.</div>
+    </form>
+</div>
+
+@section Scripts {
+    <script src="~/js/calculator.js"></script>
+}
